@@ -1,0 +1,162 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+html,body{
+    line-height: 1.4;
+    font-weight: 300;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.hero{
+
+    background-image: url(img/image5.jpg);
+    min-height: 100vh;
+    background-position: center;
+    background-size:  cover;
+    background-repeat: no-repeat;
+}
+.text{
+    color: rgb(5, 185, 20); 
+    margin: 0 auto;
+    padding-top: 64px;
+    max-width: 1000px;
+    padding-left: 16px;
+    text-align:  30px;
+    position: relative;
+    top: 90px;
+    right:180px;
+    font-size: 30px;
+
+}
+span{
+    font-size: 40px;
+    font-weight: 400;
+    color: rgb(247, 50, 76);
+}
+
+.black_box{
+
+    background-color: black;
+    padding: 20px;
+    color: white;
+    text-align: center;
+
+
+    
+    
+}
+.black_box h2{
+    font-size: 72px;
+    color: white;
+    text-align: center;
+    font-weight: 300;
+}
+.black_box h2 span{
+    font-size: 92px;
+    font-weight: 400;
+
+}
+.card-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+}
+.card{
+    width: 325px;
+    height: 400px;
+    background-color: #f0f0f0;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0px 2px 4px rgb(0,0,0,2);
+    margin: 20px;
+    
+}
+.card img{
+    width: 100%;
+    height: 50%;
+    text-align: center;
+}
+.card-content{
+    padding: 16px;
+}
+.card-content h3{
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+.card-content p{
+    color: #666;
+    font-size: 15px;
+    line-height: 1.3;
+
+}
+.card-content .btn{
+    background-color: #333;
+    display: inline-block;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top:  10px;
+    color: #f0f0f0;
+
+
+}
+.card-content .btn:hover{
+    background-color: rgb(5, 194, 5);
+    transition: 0.5s;
+}
+.mid{
+    display:flex;
+
+}
+.contact {
+    background-color:rgb(50, 1, 78);
+    color: white;
+}
+.About{
+   background-color: rgb(143, 31, 3);
+   color: white;
+   
+}
+.contact,
+.About{
+    min-height: 300px;
+    padding: 30px;
+}
+.About p,
+.contact p {
+    font-size: 20px;
+}
+footer{
+    background-color: black;
+    text-align: center;
+    color: white;
+    padding: 20px;
+    font-size: 20px;
+
+}
+@media (max-width :786px) {
+    .hero{
+        min-height: 50vh;
+    }
+    .text{
+        padding: 10px;
+        text-align: center;
+    }
+    .mid{
+        flex-direction: column;
+    }
+}
+
+    
+    
+
+
+
+
+ 
+
+
